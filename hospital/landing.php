@@ -17,7 +17,7 @@ require 'delete.php';
 require 'select.php';
 ?>
 
-<h2>Simple PDO CRUD</h2>
+<h2>HealthyCare Hospital</h2>
 
 <?php
 $editUser = null;
